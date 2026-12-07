@@ -1,0 +1,10 @@
+import { z } from "zod";
+
+export const inputSchema = z
+  .object({
+    store: z.literal("higgsfield-cli"),
+    configDir: z.string().min(1),
+  })
+  .strict();
+
+export type UsageInput = z.infer<typeof inputSchema>;

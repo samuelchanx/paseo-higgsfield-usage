@@ -1,0 +1,37 @@
+{
+  "name": "paseo-higgsfield-usage",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Shows your remaining Higgsfield AI credits and plan on Paseo's Usage screen using the logged-in higgsfield CLI.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samuelchanx/paseo-higgsfield-usage.git"
+  },
+  "keywords": [
+    "paseo",
+    "paseo-plugin",
+    "higgsfield",
+    "usage",
+    "credits"
+  ],
+  "files": [
+    "paseo-plugin.json",
+    "OVERVIEW.md",
+    "OVERVIEW.*.md",
+    "index.server.ts",
+    "server/",
+    "shared/",
+    "assets/"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types test/parse.test.mjs"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.19.3",
+    "@types/node": "^22.20.3",
+    "typescript": "^5.9.3",
+    "zod": "^4.4.3"
+  }
+}

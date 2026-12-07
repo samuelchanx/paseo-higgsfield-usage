@@ -1,0 +1,8 @@
+{
+  "id": "higgsfield-usage",
+  "name": "Higgsfield Usage",
+  "description": "Shows your remaining Higgsfield AI credits and plan on Paseo's Usage screen using the logged-in higgsfield CLI.",
+  "requirements": {
+    "paseo": ">=0.19.3"
+  }
+}
